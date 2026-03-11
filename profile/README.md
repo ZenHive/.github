@@ -2,15 +2,14 @@
 
 **Solve the meta-problem once.**
 
-Open-source Elixir and Rust libraries by [DeltaHedge](https://deltahedge.io) — advanced financial technology for the blockchain era. We build extractors, generators, and indexers so one solution covers 100+ exchanges and chains at once.
+Open-source Elixir and Rust libraries by [DeltaHedge](https://deltahedge.io). Exchange clients, blockchain indexing, and developer tooling for crypto infrastructure.
 
 ---
 
 ## Philosophy
 
-- **Patterns over instances** — 7 signing patterns cover 95% of 110+ crypto exchanges; one proc macro indexes any on-chain protocol
-- **Extract, don't hand-write** — extractors dump upstream knowledge; macros generate the rest at compile time
-- **AI agents are first-class consumers** — every library ships structured, machine-readable APIs so agents can discover, call, and verify capabilities programmatically
+- **Extract, don't hand-write** — extractors pull upstream specs; macros generate code at compile time
+- **AI agents are first-class consumers** — structured, machine-readable APIs so agents can discover and call capabilities programmatically
 - **Right language for the job** — Elixir for distributed fault-tolerant systems, Rust for low-latency write paths
 
 ## Projects
@@ -19,14 +18,14 @@ Open-source Elixir and Rust libraries by [DeltaHedge](https://deltahedge.io) —
 
 | Project | Language | Description |
 |---------|----------|-------------|
-| [rexex](https://github.com/ZenHive/rexex) | Rust + Elixir | Modular blockchain indexer — Reth ExEx write path + Phoenix read path, integrated via PostgreSQL |
+| [rexex](https://github.com/ZenHive/rexex) | Rust + Elixir | Blockchain indexer — Reth ExEx write path, Phoenix read path, PostgreSQL in between |
 | [onchain](https://github.com/ZenHive/onchain) | Elixir | Shared Ethereum library — `eth_call` reads and transaction signing via Signet |
 
 ### Exchange & Trading Infrastructure
 
 | Project | Language | Description |
 |---------|----------|-------------|
-| [ccxt_ex](https://github.com/ZenHive/ccxt_ex) | Elixir | Exchange API extraction engine — generates 110+ exchange modules from CCXT specs at compile time |
+| [ccxt_ex](https://github.com/ZenHive/ccxt_ex) | Elixir | Exchange API extraction engine — generates 100+ exchange modules from CCXT specs at compile time |
 | [ccxt_client](https://github.com/ZenHive/ccxt_client) | Elixir | Standalone exchange client — works without Node.js, ready for Hex.pm |
 | [zen_websocket](https://github.com/ZenHive/zen_websocket) | Elixir | Financial-grade WebSocket client — automatic reconnection, exponential backoff, state preservation |
 | [taapi_ex](https://github.com/ZenHive/taapi_ex) | Elixir | Technical analysis API client — 208 indicators via Taapi.io |
@@ -45,23 +44,23 @@ Open-source Elixir and Rust libraries by [DeltaHedge](https://deltahedge.io) —
 
 | Project | Language | Description |
 |---------|----------|-------------|
-| [whatsapp_mcp](https://github.com/ZenHive/whatsapp_mcp) | Go | MCP server providing full WhatsApp access via Claude Code — 47 tools powered by whatsmeow |
+| [whatsapp_mcp](https://github.com/ZenHive/whatsapp_mcp) | Elixir + Go | MCP server providing full WhatsApp access via Claude Code — 50+ tools with lazy discovery |
 
 ## Agent Economy
 
-ZenHive libraries are designed for a future where AI agents discover, transact with, and verify each other's capabilities:
+ZenHive libraries are designed so AI agents can discover and use them programmatically:
 
 - **Tier 1 — Agent-consumable**: Structured returns (`{:ok, result}` / `{:error, reason}`), never pre-formatted strings
 - **Tier 2 — Self-describing**: `descripex` generates compile-time validated API contracts with progressive discovery (`describe/0` → `describe/1` → `describe/2`)
-- **Tier 3 — Trustless verification**: Pure functions enable deterministic re-execution and on-chain validation ([EIP-8004](https://eips.ethereum.org/EIPS/eip-8004))
+- **Tier 3 — Verifiable**: Pure functions enable deterministic re-execution and independent result verification
 
 ## Tech Stack
 
-- **Elixir / Erlang OTP** — Distributed, fault-tolerant systems with 99.999% uptime potential
+- **Elixir / Erlang OTP** — Distributed, fault-tolerant systems
 - **Rust** — Low-latency, memory-safe blockchain indexing (Reth ExEx)
 - **PostgreSQL** — Single integration point between Rust write path and Elixir read path
 - **Transport** — Gun (WebSocket), Req (HTTP)
-- **Architecture** — Compile-time code generation, parameterized signing patterns, proc macro-driven indexing
+- **Architecture** — Compile-time code generation, parameterized signing patterns
 
 ## License
 
