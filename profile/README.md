@@ -18,7 +18,7 @@ Open-source Elixir and Rust libraries by [DeltaHedge](https://deltahedge.io). Ex
 
 | Project | Language | Description |
 |---------|----------|-------------|
-| [rexex](https://github.com/ZenHive/rexex) | Rust + Elixir | Blockchain indexer — Reth ExEx write path, Phoenix read path, PostgreSQL in between |
+| rexex *(private)* | Rust + Elixir | Blockchain indexer — Reth ExEx write path, Phoenix read path, PostgreSQL in between |
 | [onchain](https://github.com/ZenHive/onchain) | Elixir | Shared Ethereum library — `eth_call` reads and transaction signing via Signet |
 
 ### Exchange & Trading Infrastructure
