@@ -2,7 +2,7 @@
 
 **Solve the meta-problem once.**
 
-Open-source Elixir and Rust libraries by [DeltaHedge](https://deltahedge.io). Exchange clients, blockchain indexing, and developer tooling for crypto infrastructure.
+Open-source Elixir and Rust libraries. Exchange clients, blockchain indexing, and developer tooling for crypto infrastructure.
 
 ---
 
@@ -64,8 +64,4 @@ ZenHive libraries are designed so AI agents can discover and use them programmat
 
 ## License
 
-All public ZenHive projects are released under the [MIT License](https://opensource.org/licenses/MIT).
-
----
-
-[deltahedge.io](https://deltahedge.io)
+All public ZenHive projects are released under the [MIT License](https://opensource.org/licenses/
