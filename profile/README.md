@@ -25,7 +25,7 @@ Open-source Elixir and Rust libraries. Exchange clients, blockchain indexing, an
 
 | Project | Language | Description |
 |---------|----------|-------------|
-| [ccxt_ex](https://github.com/ZenHive/ccxt_ex) | Elixir | Exchange API extraction engine — generates 100+ exchange modules from CCXT specs at compile time |
+| [ccxt_extract](https://github.com/ZenHive/ccxt_extract) | Elixir | Exchange API extraction engine — generates 100+ exchange modules from CCXT specs |
 | [ccxt_client](https://github.com/ZenHive/ccxt_client) | Elixir | Standalone exchange client — works without Node.js, ready for Hex.pm |
 | [zen_websocket](https://github.com/ZenHive/zen_websocket) | Elixir | Financial-grade WebSocket client — automatic reconnection, exponential backoff, state preservation |
 | [taapi_ex](https://github.com/ZenHive/taapi_ex) | Elixir | Technical analysis API client — 208 indicators via Taapi.io |
